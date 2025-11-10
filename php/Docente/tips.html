@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tips de Aprendizaje para Estudiantes - Minerva Education</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <style>
+    :root {
+      --orange: #FF7A29;
+      --menu-bg: #FF6A13;
+      --light-bg: #f9f9f9;
+      --card-bg: #ffffff;
+      --shadow: rgba(0, 0, 0, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      background-color: var(--light-bg);
+      color: #333;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: var(--menu-bg);
+      padding: 2rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      min-height: 100vh;
+    }
+
+    .sidebar h2 {
+      font-size: 1.5rem;
+      color: white;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      padding: 0.8rem 1rem;
+      border-radius: 10px;
+      transition: background 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: var(--orange);
+    }
+
+    main {
+      flex: 1;
+      padding: 2rem;
+    }
+
+    header {
+      background-color: var(--orange);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 2rem;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+    }
+
+    .tip-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .tip-card {
+      background-color: var(--card-bg);
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 10px var(--shadow);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .tip-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px var(--shadow);
+    }
+
+    .tip-card i {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+      color: var(--orange);
+    }
+
+    .tip-card h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .tip-card p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    footer a {
+      color: var(--orange);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menú lateral -->
+  <nav class="sidebar">
+    <h2>Minerva</h2>
+    <a href="gestion-docentes.html"><i class="fas fa-home"></i> Inicio</a>
+    <a href="modulos.html"><i class="fas fa-book"></i> Módulos</a>
+    <a href="preguntas.html"><i class="fas fa-question-circle"></i> Preguntas</a>
+    <a href="simulacros.html"><i class="fas fa-laptop"></i> Simulacros</a>
+    <a href="tips.html"><i class="fas fa-lightbulb"></i> Tips</a>
+    <a href="estadisticas.html"><i class="fas fa-chart-line"></i> Estadísticas</a>
+  </nav>
+
+  <!-- Contenido principal -->
+  <main>
+    <header>Tips de Aprendizaje para Estudiantes</header>
+
+    <div class="tip-list">
+      <div class="tip-card">
+        <i class="fa fa-users"></i>
+        <h3>Organiza tu tiempo</h3>
+        <p>Realiza una planificación diaria para estudiar y repasar tus materiales de forma organizada. ¡La disciplina es clave!</p>
+      </div>
+
+      <div class="tip-card">
+        <i class="fa fa-chalkboard-teacher"></i>
+        <h3>Participa activamente en clase</h3>
+        <p>Escuchar, preguntar y participar en las actividades te ayudará a asimilar mejor los conceptos. ¡No tengas miedo de preguntar!</p>
+      </div>
+
+      <div class="tip-card">
+        <i class="fa fa-graduation-cap"></i>
+        <h3>Haz ejercicios prácticos</h3>
+        <p>La práctica constante es fundamental para aprender y mejorar en cada área. Resuelve ejercicios, cuestionarios y pruebas.</p>
+      </div>
+
+      <div class="tip-card">
+        <i class="fa fa-clock"></i>
+        <h3>Descansa y cuida tu bienestar</h3>
+        <p>Estudiar sin descanso puede ser contraproducente. Realiza pausas activas y asegura que duermes lo suficiente cada noche.</p>
+      </div>
+
+      <div class="tip-card">
+        <i class="fa fa-chart-line"></i>
+        <h3>Revisa tus errores</h3>
+        <p>Es importante identificar y aprender de tus errores. No dudes en repasar las áreas donde tu rendimiento pueda mejorar.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Minerva Education | <a href="#">Política de privacidad</a></p>
+    </footer>
+  </main>
+
+</body>
+</html>

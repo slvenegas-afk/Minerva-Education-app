@@ -1,0 +1,234 @@
+/* 🎨 VARIABLES DE COLORES PRINCIPALES */
+:root {
+  --text-dark: #222;        /* Color del texto oscuro general */
+  --blue: #3E8DFF;          /* Azul principal */
+  --pink: #FF88B7;          /* Rosa */
+  --green: #6EE7B7;         /* Verde */
+  --yellow: #FCD34D;        /* Amarillo */
+  --purple: #C084FC;        /* Morado */
+  --orange: #FF8A00;        /* Naranja */
+  --menu-bg: #FF6F00;       /* Fondo del menú lateral */
+}
+
+/* ======== SIDEBAR ======== */
+.sidebar {
+  width: 250px;                       /* Ancho fijo del menú lateral */
+  background-color: var(--menu-bg);   /* Color de fondo (naranja) */
+  padding: 2rem 1rem;                 /* Espaciado interno */
+  display: flex;                      /* Ordena los elementos con flexbox */
+  flex-direction: column;             /* Acomoda los elementos uno debajo del otro */
+  gap: 2.2rem;                        /* Espacio entre cada elemento */
+  border-right: 1px solid #ddd;       /* Línea divisoria a la derecha */
+  min-height: 100vh;                  /* Ocupa toda la altura de la pantalla */
+}
+
+.sidebar h2 {
+  font-size: 1.6rem;                  /* Tamaño del texto del título */
+  color: #fff;                        /* Texto blanco */
+  margin-bottom: 1rem;                /* Espacio inferior */
+  font-weight: 600;                   /* Texto semi grueso */
+  letter-spacing: 1px;                /* Espacio entre letras */
+  text-transform: uppercase;          /* Convierte a mayúsculas */
+}
+
+.sidebar a {
+  text-decoration: none;              /* Quita el subrayado del enlace */
+  color: #fff;                        /* Texto blanco */
+  font-weight: 500;                   /* Peso medio del texto */
+  padding: 0.75rem 1.25rem;           /* Espacio interno del botón */
+  border-radius: 10px;                /* Bordes redondeados */
+  transition: background 0.3s;        /* Suaviza el cambio de color */
+  font-size: 1.1rem;                  /* Tamaño de letra */
+  letter-spacing: 0.5px;              /* Separación entre letras */
+  display: flex;                      /* Alinea icono y texto en línea */
+  align-items: center;                /* Centra verticalmente */
+  margin-bottom: 1rem;                /* Espacio entre enlaces */
+  gap: 10px;                          /* Espacio entre el icono y el texto */
+}
+
+.sidebar a:hover {
+  background-color: var(--orange);    /* Cambia a naranja al pasar el ratón */
+  color: white;                       /* Mantiene el texto blanco */
+}
+
+.sidebar a i {
+  font-size: 1.3rem;                  /* Tamaño del icono dentro del enlace */
+}
+
+/* ======== HEADER ======== */
+header {
+  background-color: #fff;             /* Fondo blanco */
+  padding: 1rem 1.5rem;               /* Espaciado interno */
+  border-bottom: 1px solid #ddd;      /* Línea inferior gris */
+  display: flex;                      /* Flexbox para organizar contenido */
+  flex-wrap: wrap;                    /* Permite que los elementos bajen si no caben */
+  align-items: center;                /* Centra verticalmente */
+  justify-content: space-between;     /* Espacia los elementos a los extremos */
+  gap: 1rem;                          /* Espacio entre elementos */
+  box-sizing: border-box;             /* Incluye padding en el cálculo del tamaño */
+}
+
+.container-fluid > header {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Logo */
+header .logo {
+  width: 60px;                        /* Tamaño del logo */
+  height: auto;
+  max-width: 100%;
+}
+
+/* Texto al lado del logo */
+.logo-text {
+  font-size: 1.2rem;                  /* Tamaño del texto */
+  font-weight: bold;                  /* Texto en negrilla */
+  color: #002c5f;                     /* Azul oscuro */
+  min-width: 150px;                   /* Ancho mínimo */
+  flex-grow: 1;                       /* Ocupa espacio sobrante */
+}
+
+/* Contenedor del perfil */
+.perfil-container {
+  display: flex;                      /* Coloca los elementos del perfil en línea */
+  align-items: center;                /* Centra verticalmente */
+  gap: 0.8rem;                        /* Espacio entre elementos */
+  flex-wrap: wrap;                    /* Se acomoda en varias líneas si no cabe */
+  justify-content: flex-end;          /* Alinea a la derecha */
+  max-width: 100%;
+}
+
+/* Imagen del perfil */
+.perfil-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;                  /* Ajusta sin deformar */
+  border-radius: 50%;                 /* Hace la imagen redonda */
+  border: 2px solid #1f78d1;          /* Borde azul */
+  transition: transform 0.3s ease;    /* Efecto suave al pasar el ratón */
+}
+
+.perfil-img:hover {
+  transform: scale(1.05);             /* Aumenta un poco el tamaño al pasar el ratón */
+}
+
+/* Icono de cerrar sesión */
+.logout-icon:hover {
+  color: #dc3545;                     /* Se pone rojo al pasar el ratón */
+}
+
+/* Íconos del header */
+header a i {
+  font-size: 1.3rem;                  /* Tamaño de los íconos */
+}
+
+/* ======== ADAPTACIÓN PARA CELULARES ======== */
+@media (max-width: 576px) {
+  header {
+    flex-direction: column;           /* Pone los elementos uno debajo del otro */
+    align-items: center;              /* Centra todo */
+    text-align: center;               /* Centra el texto */
+  }
+
+  .logo-text {
+    font-size: 1rem;                  /* Texto más pequeño */
+    margin-top: 0.5rem;
+  }
+
+  .perfil-container {
+    justify-content: center;          /* Centra el perfil en pantallas pequeñas */
+  }
+}
+
+/* ======== MENÚ MÓVIL (OFFCANVAS) ======== */
+.offcanvas-start {
+  background-color: var(--menu-bg);   /* Fondo del mismo color del menú lateral */
+  border-right: 3px solid #fd5d0d;    /* Línea decorativa */
+  font-family: 'Fredoka', sans-serif; /* Fuente amigable */
+}
+
+.offcanvas-header {
+  background-color: var(--menu-bg);
+  color: white;
+  border-bottom: 1px solid #cce5ff;   /* Línea inferior */
+}
+
+.offcanvas-title {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.offcanvas-header .btn-close {
+  filter: invert(1);                  /* Cambia color del ícono de cierre */
+}
+
+.offcanvas-body {
+  padding-top: 1rem;
+}
+
+.offcanvas-body a {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.offcanvas-body a:hover {
+  background-color: var(--orange);    /* Cambia a naranja */
+  transform: translateX(3px);         /* Se mueve un poco a la derecha */
+  color: #ffffff;
+}
+
+/* ======== SECCIÓN DE BIENVENIDA (HERO) ======== */
+.hero {
+  background: #054785;                /* Fondo azul oscuro */
+  color: white;                       /* Texto blanco */
+  padding: 2rem;                      /* Espacio interno */
+  border-radius: 8px;                 /* Bordes suaves */
+  margin: 2rem 0;                     /* Espacio arriba y abajo */
+  text-align: center;                 /* Centra el texto */
+}
+
+/* ======== PIE DE PÁGINA ======== */
+footer {
+  padding: 1rem 0;                    /* Espaciado vertical */
+  border-top: 1px solid #ddd;         /* Línea superior */
+  text-align: center;                 /* Centra el texto */
+  background-color: #fff;             /* Fondo blanco */
+}
+
+footer a {
+  margin: 0 1rem;
+  color: #002c5f;                     /* Azul oscuro */
+}
+
+/* ======== BOTÓN REDONDO DE VOLVER ======== */
+.btn-circle {
+  background: #00b894;                /* Verde principal */
+  color: white;                       /* Texto blanco */
+  border-radius: 50%;                 /* Forma circular */
+  width: 45px;
+  height: 45px;
+  display: inline-flex;               /* Centra ícono dentro del círculo */
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;                  /* Tamaño del ícono */
+  margin-left: 2rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2); /* Sombra suave */
+  transition: background 0.3s ease;   /* Suaviza el cambio de color */
+}
+
+.btn-circle:hover {
+  background: #009f7f;                /* Se oscurece un poco al pasar el ratón */
+}
+
+/* ======== ÁREA PRINCIPAL ======== */
+main {
+  flex: 1;                            /* Ocupa el espacio libre restante */
+}
